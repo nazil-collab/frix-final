@@ -31,7 +31,6 @@
   document.querySelectorAll("[data-upper]").forEach(function (el) {
     el.textContent = String(get(el.getAttribute("data-upper")) || "").toUpperCase();
   });
-  if (document.getElementById("hero")) document.title = (brand.name || "Frix") + " — " + (hero.kicker ? hero.kicker + " " : "") + (hero.title || "") + " | " + list(names);
 
   /* ---------- tickers ---------- */
   document.querySelectorAll("[data-ticker]").forEach(function (el) {
